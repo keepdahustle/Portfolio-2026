@@ -1,0 +1,88 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+}
+
+:root {
+  color-scheme: dark;
+  /* Luxury Minimalist Dark Theme */
+  --bg-primary: #0b0b0b;
+  --bg-secondary: #121212;
+  --bg-tertiary: #1a1a1a;
+  --accent-primary: #ff5500;
+  --accent-hover: #ff6a1a;
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+  --text-tertiary: #707070;
+  --border-color: #2a2a2a;
+}
+
+@layer base {
+  html {
+    @apply bg-[#0b0b0b] text-[#ffffff] font-sans;
+  }
+
+  body {
+    @apply bg-[#0b0b0b] text-[#ffffff];
+  }
+
+  * {
+    @apply scroll-smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold text-white;
+  }
+
+  p {
+    @apply text-[#a0a0a0];
+  }
+
+  a {
+    @apply text-[#ff5500] hover:text-[#ff6a1a] transition-all duration-300 ease-out;
+  }
+}
+
+@layer components {
+  .accent-orange {
+    @apply text-[#ff5500];
+  }
+
+  .accent-orange-hover {
+    @apply hover:text-[#ff6a1a];
+  }
+
+  .glass-effect {
+    @apply backdrop-blur-lg bg-white/5 border border-white/10 rounded-lg;
+  }
+
+  .glass-dark {
+    @apply backdrop-blur-md bg-black/40 border border-white/5;
+  }
+
+  .gradient-accent {
+    @apply bg-gradient-to-r from-[#ff5500] via-[#ff6a1a] to-[#ff5500];
+  }
+
+  .smooth-transition {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  .text-balance-tight {
+    @apply text-balance;
+  }
+
+  .border-accent {
+    @apply border-[#ff5500]/20 hover:border-[#ff5500]/50 transition-all duration-300 ease-out;
+  }
+
+  .section-padding {
+    @apply py-20 px-4 md:px-8 lg:px-16;
+  }
+
+  .container-max {
+    @apply max-w-7xl mx-auto;
+  }
+}
